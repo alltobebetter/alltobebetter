@@ -1,4 +1,4 @@
-# :sunglasses:我是苏淋
+# 我是苏淋
 
 联系我：alltobebetter@outlook.com
 
